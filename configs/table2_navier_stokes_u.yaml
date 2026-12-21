@@ -1,0 +1,25 @@
+# Table 2, 2D Navier-Stokes, u-prediction (64x64 vorticity fields, 20,000 training frames).
+# Same trainer as the 1D experiments.
+task: functional
+name: table2_navier_stokes
+method: u
+data:
+  name: navier_stokes
+  path: data/2d/ns_V1e-3_N5000_T50.mat
+  ntr: 20000
+  nte: 5000
+  batch_size: 128
+model: {modes: 32, hidden_channels: 128, proj_channels: 256, x_dim: 2}
+prior: {kernel_length: 0.01, kernel_variance: 1.0}
+time: {dist: [uniform], flow_ratio: 0.25}
+loss: {gamma: 1.0}
+optim: {lr: 5.0e-4, weight_decay: 0.0, decay_step_size: 40, decay_gamma: 0.5}
+train:
+  epochs: 300
+  seeds: [42]
+  split_seed: 0
+  n_gen_samples: 1000
+  ema_decay: 0.999
+  save_checkpoint: true
+  checkpoint_every: 1      # epochs; makes the run resumable
+report_epochs: [100, 200, 300]

@@ -1,0 +1,18 @@
+# Table 1, Genes (gene expression time series, 20 points)
+task: functional
+name: table1_genes
+method: u            # u | x1  (override with --method)
+data:
+  name: genes
+  path: data/1d/full_genes.pt
+model: {modes: 16, hidden_channels: 256, proj_channels: 128}
+prior: {kernel_length: 0.01, kernel_variance: 0.1}     # Matern-1/2 Gaussian process
+time: {dist: [lognorm, -0.4, 1.0], flow_ratio: 0.25}
+loss: {gamma: 0.75}
+optim: {lr: 1.0e-3, weight_decay: 0.0, decay_step_size: 50, decay_gamma: 0.5}
+train:
+  epochs: 200
+  seeds: [42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+  n_gen_samples: 500
+  ema_decay: 0.999
+report_epochs: [200]

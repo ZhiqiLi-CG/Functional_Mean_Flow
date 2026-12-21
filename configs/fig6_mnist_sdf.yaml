@@ -1,0 +1,21 @@
+# Fig. 6 / Fig. 10: MNIST as 2D signed distance fields on the Functional Diffusion architecture,
+# u-prediction vs x1-prediction with t = r (flow-matching limit), 10K steps.
+# Fig. 6 varies the learning rate from 1e-4 to 1e-6, e.g. --set optim.lr=1.0e-5
+task: sdf2d
+name: fig6_mnist_sdf
+method: x1           # u | x1  (override with --method)
+data:
+  path: data/mnist_sdf_train.npz     # scripts/prepare_mnist_sdf.py
+  n_points: 500
+  m_points: 500
+model: {depth: 8, dim: 256}
+optim: {lr: 1.0e-4, weight_decay: 0}
+train:
+  batch_size: 64
+  steps: 10000
+  seed: 42
+  mixed_precision: fp16
+  ema_decay: 0.9999
+  save_every: 500
+  sample_every: 10000
+sampling: {steps: 64}

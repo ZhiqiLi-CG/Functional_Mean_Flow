@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+outputs/
+data/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.mat
+*.pkl
+wandb/
+.ipynb_checkpoints/
