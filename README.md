@@ -66,8 +66,8 @@ Results are written to `outputs/<name>_<method>`, with `name` taken from the con
 | Table 1, Population | `configs/table1_pop.yaml` | `python train.py --config configs/table1_pop.yaml --method u` | `python evaluate.py --config configs/table1_pop.yaml --method u` |
 | Table 1, GDP | `configs/table1_gdp.yaml` | `python train.py --config configs/table1_gdp.yaml --method u` | `python evaluate.py --config configs/table1_gdp.yaml --method u` |
 | Table 1, Labor | `configs/table1_labor.yaml` | `python train.py --config configs/table1_labor.yaml --method u` | `python evaluate.py --config configs/table1_labor.yaml --method u` |
-| Table 2, Navier-Stokes, $u$-prediction | `configs/table2_navier_stokes_u.yaml` | `python train.py --config configs/table2_navier_stokes_u.yaml --method u` | `python evaluate.py --config configs/table2_navier_stokes_u.yaml --method u` |
-| Table 2, Navier-Stokes, $x_1$-prediction | `configs/table2_navier_stokes.yaml` | `python train.py --config configs/table2_navier_stokes.yaml --method x1` | `python evaluate.py --config configs/table2_navier_stokes.yaml --method x1` |
+| Table 2, Navier-Stokes, u-prediction | `configs/table2_navier_stokes_u.yaml` | `python train.py --config configs/table2_navier_stokes_u.yaml --method u` | `python evaluate.py --config configs/table2_navier_stokes_u.yaml --method u` |
+| Table 2, Navier-Stokes, x1-prediction | `configs/table2_navier_stokes.yaml` | `python train.py --config configs/table2_navier_stokes.yaml --method x1` | `python evaluate.py --config configs/table2_navier_stokes.yaml --method x1` |
 | Fig. 6, Fig. 10, MNIST SDF | `configs/fig6_mnist_sdf.yaml` | `python train.py --config configs/fig6_mnist_sdf.yaml --method x1 --set optim.lr=1.0e-4` | variance log and samples are written to the output folder |
 
 Notes:
