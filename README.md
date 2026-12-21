@@ -1,8 +1,9 @@
 # Functional Mean Flow in Hilbert Space
 
 Official code for **Functional Mean Flow in Hilbert Space**
-([arXiv:2511.12898](https://arxiv.org/abs/2511.12898))
-by Zhiqi Li, Yuchen Sun, Greg Turk and Bo Zhu (Georgia Institute of Technology).
+by Zhiqi Li, Yuchen Sun, Greg Turk and Bo Zhu.
+
+[Paper](https://arxiv.org/abs/2511.12898)
 
 Functional Mean Flow (FMF) is a one-step generative model for functions. With
 `g_t = t f + (1 - t) f_0`, `f_0` drawn from a Gaussian measure, the network is trained either to predict
