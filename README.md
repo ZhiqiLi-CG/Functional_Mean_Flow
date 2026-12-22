@@ -10,6 +10,8 @@ Functional Mean Flow (FMF) is a one-step generative model for functions. With
 the average velocity (u-prediction) or the data end point (x1-prediction), using one forward-mode
 derivative (`torch.func.jvp`) per step; a sample is `f_0 + u(f_0, 0, 1)` or `x1(f_0, 0, 1)`.
 This repository covers time series, Navier-Stokes fields and 2D signed distance functions.
+For SDF generation on ShapeNet, see the improved version in
+[Cumulative Flow Map](https://github.com/ZhiqiLi-CG/Cumulative_Flow_Map).
 
 ## Install
 
